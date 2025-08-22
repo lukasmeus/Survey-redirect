@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <script>
+    // Randomly pick one of the two survey links
+    const surveys = [
+      "https://docs.google.com/forms/d/e/1FAIpQLSfpvwVebjz533vVMz_sKf5GJLErPKamHWKDd2la0FaG-IBIRQ/viewform?usp=header", // Survey A
+      "https://docs.google.com/forms/d/e/1FAIpQLSfjHqu7RQQkK2bss4rjuQr3yBiRVgchdyvgQmze8SQoxjn_xw/viewform?usp=header"  // Survey B
+    ];
+    const choice = Math.floor(Math.random() * surveys.length);
+    window.location.href = surveys[choice];
+  </script>
+</head>
+<body>
+  <p>Redirecting you to the survey...</p>
+</body>
+</html>
